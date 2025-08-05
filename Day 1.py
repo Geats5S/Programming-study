@@ -1,3 +1,5 @@
+#Daily Robot
+
 from datetime import datetime  # 导入 datetime
 
 name = input("enter your name")
@@ -17,5 +19,6 @@ if name == "Gates":
 
 else:
     print("Sorry, you have not right to access to the Program")
+
 
 
